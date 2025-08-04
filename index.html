@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Royal Leaf</title>
+   <!-- For Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <nav class="nav-bar">
+    <div class="logo-section">
+      <a href="index.html">
+        <div id="logo-img"></div>
+      </a>
+      <div class="brand">
+        <a href="index.html"><h1>Royal Leaf</h1></a>
+        <p><div class="certified"><span>PFA Approved</span></div></p>
+      </div>
+    </div>
+
+    <!-- Hidden checkbox for toggle -->
+  <input type="checkbox" id="menu-toggle" />
+
+  <!-- Label acts as toggle button -->
+  <label for="menu-toggle" class="menu-toggle">&#9776;</label>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="menu-categories.html">🍽 Menu</a></li>
+      <li><a href="#">ℹ️ About</a></li>
+      <li><a href="#">🏆 Awards</a></li>
+      <li class="phone">
+        <a href="tel:03187776054">📞 03187776054</a>
+        <div class="small-note">*We Deliver</div>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<img src="hero-image.jpg" class="responsive-img" alt="banner">
+<!-- <section class="row">
+    <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="home-pic">
+          <a href="menu-categories.html">
+        <img width="300px" height="300px" src="item1.jpg">
+        <span>Menu</span></a>
+</div>
+    </div>
+    
+    <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="home-pic">
+          <a herf="single-category.html">
+        <img width="300px" height="300px" src="item1.jpg">
+        <span>Specials</span></a>
+        </div>
+    </div>
+    
+    <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="home-pic-mid">
+            <a href="https://maps.app.goo.gl/eNfMZx8hYpLU1msS6" target="_blank">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3381
+        .234851639042!2d72.69270907489368!3d32.06289612013915!2m3!1f0!2f0!3f0!3m2!1i1024!2i768
+        !4f13.1!3m3!1m2!1s0x392177001c655bd7%3A0x108030a64ba1103d!2sRanchers!5e0!3m2!1sen!
+        2s!4v1754031816591!5m2!1sen!2s" width="900" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <span>Map</span></a>
+        </div>
+    </div>
+</div>
+</section> -->
+<!-- **********home tiles *********-->
+<div id="home-tiles" class="row">
+  <div class="shop-section">
+ 
+  <div class="menu-title">
+    <a href="menu-categories.html">
+      <div class="menu-text"><span>Menu</span></div>
+    </a>
+  </div>
+
+  
+  <div class="single">
+    <a href="single-category.html">
+      <div class="single-title"><span>Specials</span></div>
+    </a>
+  </div>
+  
+  
+  <div class="map">
+    
+     <a href="https://maps.app.goo.gl/eNfMZx8hYpLU1msS6" target="_blank">
+    <div class="map-span">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3381.234851639042!2d72.69270907489368!3d32.06289612013915!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x392177001c655bd7%3A0x108030a64ba1103d!2sRanchers!5e0!3m2!1sen!2s!4v1754031816591!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <span>Map</span></div></a>
+  </div> 
+</div>
+</div>
+
+<footer class="panel-footer">
+<div class="footer-content">
+  <div class="row-section">
+    <section class="hours">
+      <span>Hours:</span><br>
+      Sat -Thurs: 11:15am - 10:30pm<br>
+      Friday: 11:15am - 2:30pm<br>
+    </section>
+    <section class="address">
+      <span>Address:</span><br>
+      7105 Reistertown Road<br>
+      Baltimore, Md 21215
+      <p>Delivery area within 3-4 miles, with minimum </p>
+        <p>order of Rs.2000</p>
+    </section>
+    <section class="testimonials">
+      <p>Follow us on</p>
+     <span><i class="fa-brands fa-facebook"></i></span>
+    <span><i class="fa-brands fa-linkedin"></i></span>
+   <span><i class="fa-brands fa-instagram"></i></span>
+    </section>
+  </div>
+  <div class="copyright">
+    <i class="fa-regular fa-copyright"></i>
+    CopyRight 2025 Khan's Imperial Table
+  </div>
+</div>
+</footer>
+
+
+
+</body>
+</html>
